@@ -1,0 +1,22 @@
+[project]
+name = "stockify"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Tanakorn Onlamoon",email = "tanakorn.phinx@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "yfinance (>=0.2.66,<0.3.0)",
+    "pandas (>=2.3.3,<3.0.0)",
+    "pandas-ta (>=0.4.71b0,<0.5.0)",
+    "matplotlib (>=3.10.7,<4.0.0)"
+]
+
+[tool.poetry]
+packages = [{include = "stockify", from = "src"}]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
